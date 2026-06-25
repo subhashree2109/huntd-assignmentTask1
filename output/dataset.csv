@@ -1,0 +1,41 @@
+repository,login,name,classification,contributions,share,company,linkedin_url,job_title,company_name,location,profile
+openai/codex,jif-oai,jif,Internal,1149,20.3,,https://www.linkedin.com/in/lisacarrmba,,,,https://github.com/jif-oai
+openai/codex,bolinfest,Michael Bolin,External,998,17.64,Meta,https://www.linkedin.com/in/michael-bolin-7632712,,,,https://github.com/bolinfest
+openai/codex,aibrahim-oai,Ahmed Ibrahim,Internal,581,10.27,OpenAI,https://www.linkedin.com/in/ahmedibrhm,,,,https://github.com/aibrahim-oai
+openai/codex,pakrym-oai,,Internal,532,9.4,,https://www.linkedin.com/in/pakrym,,,,https://github.com/pakrym-oai
+openai/codex,etraut-openai,Eric Traut,Internal,471,8.32,,https://www.linkedin.com/in/eric-traut-79a815137,,,,https://github.com/etraut-openai
+openai/codex,dylan-hurd-oai,Dylan Hurd,Internal,219,3.87,OpenAI,,,,,https://github.com/dylan-hurd-oai
+openai/codex,nornagon-openai,Jeremy Rose,Internal,204,3.6,,,,,,https://github.com/nornagon-openai
+openai/codex,owenlin0,Owen Lin,External,160,2.83,,,,,,https://github.com/owenlin0
+openai/codex,viyatb-oai,,Internal,143,2.53,,,,,,https://github.com/viyatb-oai
+openai/codex,iceweasel-oai,,Internal,133,2.35,,,,,,https://github.com/iceweasel-oai
+openai/codex,xl-openai,,Internal,131,2.31,,,,,,https://github.com/xl-openai
+openai/codex,dependabot[bot],,External,126,2.23,,,,,,https://github.com/apps/dependabot
+openai/codex,sayan-oai,,Internal,121,2.14,,,,,,https://github.com/sayan-oai
+openai/codex,anp-oai,Adam Perry @ OpenAI,Internal,111,1.96,,,,,,https://github.com/anp-oai
+openai/codex,mzeng-openai,Matthew Zeng,Internal,106,1.87,,,,,,https://github.com/mzeng-openai
+openai/codex,celia-oai,Celia Chen,Internal,105,1.86,,,,,,https://github.com/celia-oai
+openai/codex,charley-oai,Charley Cunningham,Internal,103,1.82,,,,,,https://github.com/charley-oai
+openai/codex,gpeal,Gabriel Peal,Internal,89,1.57,OpenAI,,,,,https://github.com/gpeal
+openai/codex,tibo-openai,Thibault Sottiaux,Internal,89,1.57,,,,,,https://github.com/tibo-openai
+openai/codex,fcoury-oai,Felipe Coury,Internal,88,1.56,,,,,,https://github.com/fcoury-oai
+google-gemini/gemini-cli,scidomino,Tommaso Sciortino,Internal,391,11.28,Google,https://www.linkedin.com/in/tommasosciortino,,,,https://github.com/scidomino
+google-gemini/gemini-cli,NTaylorMullen,N. Taylor Mullen,Internal,332,9.58,Google,https://www.linkedin.com/in/ntaylormullen,,,,https://github.com/NTaylorMullen
+google-gemini/gemini-cli,abhipatel12,Abhi,Internal,273,7.87,Google,https://www.linkedin.com/in/abhiyadav,,,,https://github.com/abhipatel12
+google-gemini/gemini-cli,jacob314,Jacob Richman,Internal,273,7.87,Google,https://www.linkedin.com/in/jacob-richman-5634565,,,,https://github.com/jacob314
+google-gemini/gemini-cli,SandyTao520,Sandy Tao,Internal,229,6.61,Google,https://www.linkedin.com/in/shatao520,,,,https://github.com/SandyTao520
+google-gemini/gemini-cli,mattKorwel,matt korwel,Internal,172,4.96,Google,,,,,https://github.com/mattKorwel
+google-gemini/gemini-cli,olcan,Olcan,External,170,4.9,,,,,,https://github.com/olcan
+google-gemini/gemini-cli,jerop,Jerop Kipruto,Internal,167,4.82,@google,,,,,https://github.com/jerop
+google-gemini/gemini-cli,chrstnb,christine betts,Internal,156,4.5,@google-gemini ,,,,,https://github.com/chrstnb
+google-gemini/gemini-cli,skeshive,Shreya Keshive,Internal,150,4.33,Google,,,,,https://github.com/skeshive
+google-gemini/gemini-cli,galz10,Gal Zahavi,Internal,142,4.1,Google ,,,,,https://github.com/galz10
+google-gemini/gemini-cli,gemini-cli-robot,,Internal,135,3.89,,,,,,https://github.com/gemini-cli-robot
+google-gemini/gemini-cli,adamfweidman,Adam Weidman,Internal,132,3.81,Google,,,,,https://github.com/adamfweidman
+google-gemini/gemini-cli,sehoon38,Sehoon Shon,External,130,3.75,,,,,,https://github.com/sehoon38
+google-gemini/gemini-cli,allenhutchison,Allen Hutchison,Internal,116,3.35,Google,,,,,https://github.com/allenhutchison
+google-gemini/gemini-cli,gundermanc,Christian Gunderman,Internal,108,3.12,@Google,,,,,https://github.com/gundermanc
+google-gemini/gemini-cli,KeijiBranshi,Brandon Keiji,External,103,2.97,,,,,,https://github.com/KeijiBranshi
+google-gemini/gemini-cli,joshualitt,,External,100,2.88,,,,,,https://github.com/joshualitt
+google-gemini/gemini-cli,Adib234,,External,99,2.86,,,,,,https://github.com/Adib234
+google-gemini/gemini-cli,bdmorgan,Bryan Morgan,Internal,89,2.57,Google,,,,,https://github.com/bdmorgan
